@@ -1,0 +1,48 @@
+{
+  "frames": 5950,
+  "points_raw": 216592270,
+  "nonfinite_points": 0,
+  "duplicate_xyz_pct": 0.0,
+  "imbalance_ratio": 13006.563632576546,
+  "rarest_class": "pole",
+  "void_share_pct": 32.24718961576976,
+  "points_per_frame_after_voxel": 19392.21680672269,
+  "frames_over_cap": 5862,
+  "max_mixed_voxel_class": "mud",
+  "calib_best": [
+    "inv(T_cam)\u00b7T_vel",
+    "Brown-Conrady"
+  ],
+  "calib_agree": 0.7177602225243065,
+  "fov_frac_median": 0.15292557874454116,
+  "label_agree_overall_pct": 71.35476621918413,
+  "label_agree_worst": {
+    "person": 4.2,
+    "pole": 5.6,
+    "fence": 7.2
+  },
+  "mi_flat_rgb_max": 0.11908459321010945,
+  "mi_flat_lidar_max": 0.22129605126930274,
+  "test_gap_frames_median": 837.0,
+  "test_nearest_cos_median": 0.884769709908979,
+  "test_random_cos_median": 0.8634386912903663,
+  "ks_train_test_max": 0.22049995435487424,
+  "subset_js_max": 0.0017885795386363593,
+  "subset_ks_max": 0.05447817401225408,
+  "fov_rare_coverage": {
+    "grass": 32.2,
+    "tree": 7.0,
+    "pole": 16.7,
+    "water": 43.1,
+    "vehicle": 0.5,
+    "log": 31.0,
+    "person": 11.1,
+    "fence": 3.1,
+    "bush": 10.9,
+    "concrete": 5.6,
+    "barrier": 22.1,
+    "puddle": 65.9,
+    "mud": 68.1,
+    "rubble": 14.6
+  }
+}

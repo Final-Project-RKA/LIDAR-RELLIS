@@ -1,0 +1,4 @@
+EDA pass: 5950 frames, 60s compute
+frames 5950 | balanced sample 1,033,255 | uniform sample 892,500
+frames still above 8000 after voxel: 5862 / 5950
+E001_EDA_DONE

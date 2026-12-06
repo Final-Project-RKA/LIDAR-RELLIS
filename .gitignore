@@ -1,0 +1,158 @@
+# ------------------------------------------------------------------------------
+# 1. Dataset & Interim Caches (Never commit raw data per RULES.md)
+# ------------------------------------------------------------------------------
+/data/*
+!/data/annotations/
+!/data/annotations/**
+!/data/README.md
+
+# Explicit raw and interim caches
+/data/raw/
+/data/interim/
+
+# ------------------------------------------------------------------------------
+# 2. Model Weights & Training Checkpoints (RULES.md section 7.1)
+# ------------------------------------------------------------------------------
+models/
+**/models/
+checkpoints/
+**/checkpoints/
+lightning_logs/
+wandb/
+mlruns/
+
+# Serialized model weights & binary weights
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.onnx
+*.ckpt
+*.h5
+*.tflite
+*.joblib
+*.pkl
+*.pickle
+
+# ------------------------------------------------------------------------------
+# 3. Archives & Compressed Files (Prevent committing large bundles)
+# ------------------------------------------------------------------------------
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.7z
+*.rar
+*.iso
+
+# ------------------------------------------------------------------------------
+# 4. Partial, Temporary & Swap Files
+# ------------------------------------------------------------------------------
+*.part
+*.crdownload
+*.tmp
+*.temp
+*~
+*.swp
+*.swo
+
+# ------------------------------------------------------------------------------
+# 5. Credentials, Tokens & Secrets (HARD RULE: Never commit credentials)
+# ------------------------------------------------------------------------------
+kaggle.json
+**/kaggle.json
+.kaggle/
+**/.kaggle/
+*token*.txt
+*token*.json
+*.token
+.token*
+pair_token*
+token_file*
+*.pem
+*.key
+id_rsa*
+.env
+.env.*
+!.env.example
+
+# ------------------------------------------------------------------------------
+# 6. Python & Virtual Environments
+# ------------------------------------------------------------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+env.bak/
+venv.bak/
+
+# ------------------------------------------------------------------------------
+# 7. Jupyter & Marimo Runtime / Caches
+# ------------------------------------------------------------------------------
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+__marimo__/
+.marimo/
+.marimo_cache/
+*.marimo.toml
+
+# ------------------------------------------------------------------------------
+# 8. Testing, Coverage & Linters
+# ------------------------------------------------------------------------------
+.cache/
+**/.cache/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+.hypothesis/
+
+# ------------------------------------------------------------------------------
+# 9. OS & IDE Specific Files
+# ------------------------------------------------------------------------------
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
+*.sublime-project
+*.sublime-workspace
+
+# ------------------------------------------------------------------------------
+# 10. CLI & Scraping Tools
+# ------------------------------------------------------------------------------
+.firecrawl/
+AGENTS.md

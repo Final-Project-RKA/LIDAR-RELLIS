@@ -1,0 +1,48 @@
+{
+  "pairing": {
+    "has_images": {
+      "train": 3302,
+      "val": 983,
+      "test": 1672
+    },
+    "has_image_label": {
+      "train": 3302,
+      "val": 983,
+      "test": 1672
+    },
+    "has_vel_bin": {
+      "train": 3302,
+      "val": 980,
+      "test": 1668
+    },
+    "has_vel_label": {
+      "train": 3302,
+      "val": 980,
+      "test": 1668
+    },
+    "complete": {
+      "train": 3302,
+      "val": 980,
+      "test": 1668
+    },
+    "n_listed": {
+      "train": 3302,
+      "val": 983,
+      "test": 1672
+    }
+  },
+  "integrity": {
+    "frames_scanned": 5950,
+    "frames_len_mismatch": 0,
+    "frames_with_nonfinite": 0,
+    "points_nonfinite": 0,
+    "frames_with_unknown_id": 0,
+    "points_unknown_id": 0,
+    "frames_all_void": 0
+  },
+  "selected": {
+    "test": 375,
+    "train": 900,
+    "val": 225
+  }
+}

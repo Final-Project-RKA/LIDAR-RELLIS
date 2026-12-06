@@ -1,0 +1,19 @@
+[project]
+name = "rellis-fusion"
+version = "0.1.0"
+requires-python = ">=3.10"
+dependencies = [
+    "marimo",
+    "numpy",
+    "pandas",
+    "matplotlib",
+    "pillow",
+    "pyyaml",
+    "scipy",
+    "scikit-learn",
+    "gdown",
+]
+
+[tool.marimo.runtime]
+on_cell_change = "lazy"
+auto_instantiate = false

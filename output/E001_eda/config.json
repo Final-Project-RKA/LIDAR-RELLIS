@@ -1,0 +1,33 @@
+{
+  "exp_id": "E001_eda",
+  "parent": "E000_data",
+  "seed": 42,
+  "raw_dir": "/marimo/rellis/data/raw",
+  "interim_dir": "/marimo/rellis/data/interim",
+  "frames_file": "/marimo/rellis/output/E000_data/frames.parquet",
+  "zips": {
+    "vel_bin": "vel_bin.zip",
+    "vel_label": "vel_label.zip",
+    "images": "images.zip",
+    "image_label": "image_label_id.zip",
+    "vel2os1": "vel2os1.zip",
+    "transforms": "transforms.zip",
+    "camera_info": "camera_info.zip"
+  },
+  "r_min": 1.0,
+  "r_max": 50.0,
+  "voxel": 0.08,
+  "max_points": 8000,
+  "n_per_class": 30,
+  "n_uniform": 150,
+  "calib_check_frames": 80,
+  "flat_classes": [
+    "grass",
+    "concrete",
+    "puddle",
+    "mud"
+  ],
+  "workers": 16,
+  "debug": 0,
+  "run": 1
+}
