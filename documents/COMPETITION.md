@@ -18,7 +18,7 @@ Proposal: `Datmin.pdf` / `paper/main.tex` (Final Project Data Mining, semester 3
 | Official split | image split: train 3302 / val 983 / test 1672 frames | proposal (verify in E000) |
 | Training subset | 1500 frames (900/225/375), 40% rare-class quota, 60% proportional per sequence | proposal |
 | Metric (primary) | mIoU over 14 classes, void ignored; also OA, macro/weighted F1, per-class IoU; reported 360° and in-FOV | proposal |
-| Compute | molab only (`documents/RULES.md` 4.4) | team decision 2026-12-01 |
+| Compute | molab primary (RTX PRO 6000 96 GB, RAM 160 GB); fallback: local `/mnt/windows/rellis3d_data` or Google Colab | team decision 2026-12-06 |
 | Deadline | TODO | |
 
 ## Downloads (Google Drive IDs from the README)
@@ -36,12 +36,22 @@ Proposal: `Datmin.pdf` / `paper/main.tex` (Final Project Data Mining, semester 3
 
 Drive may throttle downloads ("wait 24h"). Fallback: Baidu mirror in the README.
 
-## Settled facts (E000/E001)
+## Settled facts (E000/E001/E002)
 
-- Pairing: image `frameNNNNNN-<ts>.jpg` ↔ Velodyne `NNNNNN.bin` / `.label`, same sequence. 5950 of 5957 split frames complete.
-- Calibration: `T_cam←vel = inv(T_transforms) @ T_vel2os1`, per sequence (`src/eda_pass.cam_from_vel`). Distortion from proposal.
-- Official split per sequence: train 00000/00002/00003/00004; val 00000/00001; test 00000/00001/00002. Val lacks water, pole, vehicle, fence.
-- Image labels (`image_label_id.zip`, Drive `16URBUQn_VOGvUqfms-0I8HHKMtjPHsu5`) used only to verify calibration and label noise.
+- Pairing: image `frameNNNNNN-<ts>.jpg` ↔ Velodyne `NNNNNN.bin` / `.label`, same sequence. 5950 of 5957 split frames complete (3302 train / 980 val / 1668 test).
+- Calibration: `T_cam←vel = inv(T_transforms) @ T_vel2os1`, per sequence (`src/eda_pass.cam_from_vel`). Brown-Conrady distortion + `r2 < 1.0` guard (`calib_agree = 71.78%`).
+- Official split per sequence: train 00000/00002/00003/00004; val 00000/00001; test 00000/00001/00002. Val lacks `water`, `pole`, `vehicle`, `fence` (checkpoint `val mIoU` monitors 10 present classes).
+- Image labels (`image_label_id.zip`, Drive `16URBUQn_VOGvUqfms-0I8HHKMtjPHsu5`) used only to verify calibration and label noise (`person` 4.2% pixel agreement).
+- Preprocessing spec (`E002_features`, `src/features.py`): labels mapped to `0..13` (`y = learn_id - 1`), `void` dropped, `1–50 m` range, `0.08 m` voxel, no cap on `val`/`test` (and `train` full-voxel by default), `local_context(cell=0.5)` computed before any subsampling, per-frame `p2–p98` RGB exposure normalization, train-only `z-score` (RGB stats over `in_fov == 1` only; out-of-FOV RGB zeroed AFTER standardization).
+- Git rule (HARD): NEVER run `git push` unless the user gives an exact explicit push command.
+
+## Planned 5 Experimental Scenarios
+
+1. **Skenario 1 (Ablasi Modalitas):** `PointMLPNet` LiDAR-only (11 fitur) vs Multimodal LiDAR+RGB (15 fitur), dievaluasi terpisah pada 360° penuh & in-FOV.
+2. **Skenario 2 (Komparasi Model):** Model SOTA pembanding vs kustomisasi Deep Learning ringan (`PointMLPNet`) — mIoU vs ukuran/kecepatan inferensi.
+3. **Skenario 3 (Mitigasi Color Shift):** RGB mentah `[0, 1]` vs RGB ternormalisasi relatif (`p2–p98` per-frame + masked z-score) untuk mengatasi KS shift `0.37–0.38`.
+4. **Skenario 4 (Ketimpangan & Noise Label):** Cross-Entropy standar vs Class-Weighted Loss; evaluasi 14 kelas penuh vs 13 kelas tanpa artefak `person` (4.21%).
+5. **Skenario 5 (Konteks Lokal & Sampling Titik):** Tanpa konteks lokal (8 fitur) vs dengan konteks lokal `0.5 m` (11 fitur), serta perbandingan `cap 8000` vs full-voxel.
 
 ## Changelog
 
@@ -49,3 +59,4 @@ Drive may throttle downloads ("wait 24h"). Fallback: Baidu mirror in the README.
 |---|---|
 | 2026-12-01 | Card created for RELLIS-3D; DS4 card archived. |
 | 2026-12-01 | Pairing, calibration convention, split layout settled by E000_data / E001_eda. |
+| 2026-12-06 | Added E002_features preprocessing spec, 5 experimental scenarios, compute fallback, and no-push rule. |

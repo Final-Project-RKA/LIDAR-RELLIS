@@ -1,0 +1,12 @@
+{
+  "exp_id": "E002_features",
+  "parent": "E001_eda",
+  "r_min": 1.0,
+  "r_max": 50.0,
+  "voxel": 0.08,
+  "local_cell": 0.5,
+  "train_cap": null,
+  "eval_cap": null,
+  "rgb_norm": "per_frame_p2_p98",
+  "zscore_fit": "train_only_masked_rgb"
+}

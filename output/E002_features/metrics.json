@@ -1,0 +1,115 @@
+{
+  "splits": {
+    "train": {
+      "frames": 900,
+      "points": 17776296,
+      "in_fov_points": 2757849,
+      "in_fov_pct": 15.51,
+      "class_counts": {
+        "grass": 5321808,
+        "tree": 3387724,
+        "pole": 608,
+        "water": 3996,
+        "vehicle": 2302,
+        "log": 29442,
+        "person": 275713,
+        "fence": 83491,
+        "bush": 7360977,
+        "concrete": 935586,
+        "barrier": 59610,
+        "puddle": 28650,
+        "mud": 102109,
+        "rubble": 184280
+      },
+      "present_classes": [
+        "grass",
+        "tree",
+        "pole",
+        "water",
+        "vehicle",
+        "log",
+        "person",
+        "fence",
+        "bush",
+        "concrete",
+        "barrier",
+        "puddle",
+        "mud",
+        "rubble"
+      ]
+    },
+    "val": {
+      "frames": 225,
+      "points": 4782504,
+      "in_fov_points": 683665,
+      "in_fov_pct": 14.3,
+      "class_counts": {
+        "grass": 644611,
+        "tree": 1449167,
+        "pole": 0,
+        "water": 0,
+        "vehicle": 0,
+        "log": 16424,
+        "person": 42022,
+        "fence": 0,
+        "bush": 2435265,
+        "concrete": 25363,
+        "barrier": 20578,
+        "puddle": 2987,
+        "mud": 19528,
+        "rubble": 126559
+      },
+      "present_classes": [
+        "grass",
+        "tree",
+        "log",
+        "person",
+        "bush",
+        "concrete",
+        "barrier",
+        "puddle",
+        "mud",
+        "rubble"
+      ]
+    },
+    "test": {
+      "frames": 375,
+      "points": 6800445,
+      "in_fov_points": 1083048,
+      "in_fov_pct": 15.93,
+      "class_counts": {
+        "grass": 1614645,
+        "tree": 1168940,
+        "pole": 1094,
+        "water": 4,
+        "vehicle": 14567,
+        "log": 1992,
+        "person": 92366,
+        "fence": 19420,
+        "bush": 3103716,
+        "concrete": 756293,
+        "barrier": 4256,
+        "puddle": 8322,
+        "mud": 11638,
+        "rubble": 3192
+      },
+      "present_classes": [
+        "grass",
+        "tree",
+        "pole",
+        "water",
+        "vehicle",
+        "log",
+        "person",
+        "fence",
+        "bush",
+        "concrete",
+        "barrier",
+        "puddle",
+        "mud",
+        "rubble"
+      ]
+    }
+  },
+  "elapsed_sec": 93.16
+}
