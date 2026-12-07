@@ -1,4 +1,4 @@
-"""PointMLPNet, GPU training loop and segmentation metrics used by notebook/20_modeling.py.
+"""PointMLPNet, GPU training loop and segmentation metrics used by notebook/04_modeling.ipynb.
 
 Data stay as whole-split tensors on the GPU (train split is ~1 GB), so an epoch is a
 random permutation plus mini-batch slicing; no DataLoader is needed.

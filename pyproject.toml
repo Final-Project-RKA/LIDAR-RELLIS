@@ -3,7 +3,7 @@ name = "rellis-fusion"
 version = "0.1.0"
 requires-python = ">=3.10"
 dependencies = [
-    "marimo",
+    "ipykernel",
     "numpy",
     "pandas",
     "matplotlib",
@@ -12,8 +12,7 @@ dependencies = [
     "scipy",
     "scikit-learn",
     "gdown",
+    "pyarrow",
+    "torch",
+    "tqdm",
 ]
-
-[tool.marimo.runtime]
-on_cell_change = "lazy"
-auto_instantiate = false
