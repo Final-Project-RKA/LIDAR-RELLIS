@@ -1,0 +1,660 @@
+{
+  "perm": [
+    {
+      "model": "A",
+      "unit": "[group] angles (az, elev)",
+      "d_all_mean": 0.03835,
+      "d_all_std": 0.00559,
+      "d_fov_mean": 0.0414,
+      "d_fov_std": 0.00405
+    },
+    {
+      "model": "A",
+      "unit": "[group] intensity",
+      "d_all_mean": 0.02649,
+      "d_all_std": 0.001,
+      "d_fov_mean": 0.03514,
+      "d_fov_std": 0.00088
+    },
+    {
+      "model": "A",
+      "unit": "[group] local context",
+      "d_all_mean": 0.07824,
+      "d_all_std": 0.00307,
+      "d_fov_mean": 0.07855,
+      "d_fov_std": 0.00334
+    },
+    {
+      "model": "A",
+      "unit": "[group] position (x,y,z)",
+      "d_all_mean": 0.0467,
+      "d_all_std": 0.00144,
+      "d_fov_mean": 0.03917,
+      "d_fov_std": 0.00527
+    },
+    {
+      "model": "A",
+      "unit": "[group] range",
+      "d_all_mean": 0.02857,
+      "d_all_std": 0.00294,
+      "d_fov_mean": 0.02992,
+      "d_fov_std": 0.00493
+    },
+    {
+      "model": "A",
+      "unit": "cos_az",
+      "d_all_mean": 0.01968,
+      "d_all_std": 0.00186,
+      "d_fov_mean": 0.01359,
+      "d_fov_std": 0.00349
+    },
+    {
+      "model": "A",
+      "unit": "elevation",
+      "d_all_mean": 0.01923,
+      "d_all_std": 0.00179,
+      "d_fov_mean": 0.02341,
+      "d_fov_std": 0.00363
+    },
+    {
+      "model": "A",
+      "unit": "intensity",
+      "d_all_mean": 0.0265,
+      "d_all_std": 0.00099,
+      "d_fov_mean": 0.03512,
+      "d_fov_std": 0.00079
+    },
+    {
+      "model": "A",
+      "unit": "log_density_local",
+      "d_all_mean": 0.00497,
+      "d_all_std": 0.00098,
+      "d_fov_mean": 0.01342,
+      "d_fov_std": 0.00059
+    },
+    {
+      "model": "A",
+      "unit": "range",
+      "d_all_mean": 0.02857,
+      "d_all_std": 0.00293,
+      "d_fov_mean": 0.02991,
+      "d_fov_std": 0.00487
+    },
+    {
+      "model": "A",
+      "unit": "sin_az",
+      "d_all_mean": 0.00512,
+      "d_all_std": 0.00428,
+      "d_fov_mean": 0.00623,
+      "d_fov_std": 0.00403
+    },
+    {
+      "model": "A",
+      "unit": "x",
+      "d_all_mean": 0.0119,
+      "d_all_std": 0.00204,
+      "d_fov_mean": 0.01173,
+      "d_fov_std": 0.00513
+    },
+    {
+      "model": "A",
+      "unit": "y",
+      "d_all_mean": 0.01518,
+      "d_all_std": 0.00639,
+      "d_fov_mean": 0.00702,
+      "d_fov_std": 0.00467
+    },
+    {
+      "model": "A",
+      "unit": "z",
+      "d_all_mean": 0.03384,
+      "d_all_std": 0.00463,
+      "d_fov_mean": 0.03395,
+      "d_fov_std": 0.00437
+    },
+    {
+      "model": "A",
+      "unit": "z_rel_local",
+      "d_all_mean": 0.03109,
+      "d_all_std": 0.0012,
+      "d_fov_mean": 0.0313,
+      "d_fov_std": 0.00183
+    },
+    {
+      "model": "A",
+      "unit": "z_std_local",
+      "d_all_mean": 0.06856,
+      "d_all_std": 0.00042,
+      "d_fov_mean": 0.05637,
+      "d_fov_std": 0.00167
+    },
+    {
+      "model": "B",
+      "unit": "[group] angles (az, elev)",
+      "d_all_mean": 0.04597,
+      "d_all_std": 0.00319,
+      "d_fov_mean": 0.04762,
+      "d_fov_std": 0.00533
+    },
+    {
+      "model": "B",
+      "unit": "[group] fov flag",
+      "d_all_mean": 0.00706,
+      "d_all_std": 0.00099,
+      "d_fov_mean": 0.00363,
+      "d_fov_std": 0.00099
+    },
+    {
+      "model": "B",
+      "unit": "[group] intensity",
+      "d_all_mean": 0.02561,
+      "d_all_std": 0.00106,
+      "d_fov_mean": 0.02433,
+      "d_fov_std": 0.0016
+    },
+    {
+      "model": "B",
+      "unit": "[group] local context",
+      "d_all_mean": 0.07706,
+      "d_all_std": 0.00189,
+      "d_fov_mean": 0.0688,
+      "d_fov_std": 0.00335
+    },
+    {
+      "model": "B",
+      "unit": "[group] position (x,y,z)",
+      "d_all_mean": 0.04269,
+      "d_all_std": 0.00481,
+      "d_fov_mean": 0.03197,
+      "d_fov_std": 0.00087
+    },
+    {
+      "model": "B",
+      "unit": "[group] range",
+      "d_all_mean": 0.02801,
+      "d_all_std": 0.00093,
+      "d_fov_mean": 0.03405,
+      "d_fov_std": 0.00252
+    },
+    {
+      "model": "B",
+      "unit": "[group] rgb",
+      "d_all_mean": 0.00697,
+      "d_all_std": 0.00028,
+      "d_fov_mean": 0.03709,
+      "d_fov_std": 0.00132
+    },
+    {
+      "model": "B",
+      "unit": "b_norm",
+      "d_all_mean": 0.01113,
+      "d_all_std": 0.00073,
+      "d_fov_mean": 0.0523,
+      "d_fov_std": 0.00279
+    },
+    {
+      "model": "B",
+      "unit": "cos_az",
+      "d_all_mean": 0.02062,
+      "d_all_std": 0.00182,
+      "d_fov_mean": 0.015,
+      "d_fov_std": 0.00256
+    },
+    {
+      "model": "B",
+      "unit": "elevation",
+      "d_all_mean": 0.0178,
+      "d_all_std": 0.00079,
+      "d_fov_mean": 0.01903,
+      "d_fov_std": 0.0044
+    },
+    {
+      "model": "B",
+      "unit": "g_norm",
+      "d_all_mean": 0.00683,
+      "d_all_std": 0.00036,
+      "d_fov_mean": 0.04017,
+      "d_fov_std": 0.00165
+    },
+    {
+      "model": "B",
+      "unit": "in_fov",
+      "d_all_mean": 0.00708,
+      "d_all_std": 0.00106,
+      "d_fov_mean": 0.00359,
+      "d_fov_std": 0.00108
+    },
+    {
+      "model": "B",
+      "unit": "intensity",
+      "d_all_mean": 0.02565,
+      "d_all_std": 0.00108,
+      "d_fov_mean": 0.02433,
+      "d_fov_std": 0.00162
+    },
+    {
+      "model": "B",
+      "unit": "log_density_local",
+      "d_all_mean": 0.00477,
+      "d_all_std": 0.00119,
+      "d_fov_mean": 0.01138,
+      "d_fov_std": 0.00294
+    },
+    {
+      "model": "B",
+      "unit": "r_norm",
+      "d_all_mean": 0.00521,
+      "d_all_std": 0.00094,
+      "d_fov_mean": 0.03248,
+      "d_fov_std": 0.00038
+    },
+    {
+      "model": "B",
+      "unit": "range",
+      "d_all_mean": 0.028,
+      "d_all_std": 0.00092,
+      "d_fov_mean": 0.03426,
+      "d_fov_std": 0.00223
+    },
+    {
+      "model": "B",
+      "unit": "sin_az",
+      "d_all_mean": 0.01372,
+      "d_all_std": 0.0064,
+      "d_fov_mean": 0.00936,
+      "d_fov_std": 0.00221
+    },
+    {
+      "model": "B",
+      "unit": "x",
+      "d_all_mean": 0.0078,
+      "d_all_std": 0.00132,
+      "d_fov_mean": 0.00638,
+      "d_fov_std": 0.00329
+    },
+    {
+      "model": "B",
+      "unit": "y",
+      "d_all_mean": 0.01405,
+      "d_all_std": 0.00352,
+      "d_fov_mean": 0.00518,
+      "d_fov_std": 0.00572
+    },
+    {
+      "model": "B",
+      "unit": "z",
+      "d_all_mean": 0.03305,
+      "d_all_std": 0.00251,
+      "d_fov_mean": 0.02545,
+      "d_fov_std": 0.00247
+    },
+    {
+      "model": "B",
+      "unit": "z_rel_local",
+      "d_all_mean": 0.02902,
+      "d_all_std": 0.00208,
+      "d_fov_mean": 0.02445,
+      "d_fov_std": 0.00223
+    },
+    {
+      "model": "B",
+      "unit": "z_std_local",
+      "d_all_mean": 0.07068,
+      "d_all_std": 0.00272,
+      "d_fov_mean": 0.0573,
+      "d_fov_std": 0.00115
+    }
+  ],
+  "attr_check": [
+    {
+      "index": 0,
+      "model": "A",
+      "seed": 0,
+      "ig_gap_median": 0.00023,
+      "ig_gap_p95": 0.00228,
+      "spearman_ig_vs_gxi": 0.60309
+    },
+    {
+      "index": 1,
+      "model": "A",
+      "seed": 1,
+      "ig_gap_median": 0.00023,
+      "ig_gap_p95": 0.00105,
+      "spearman_ig_vs_gxi": 0.63153
+    },
+    {
+      "index": 2,
+      "model": "A",
+      "seed": 2,
+      "ig_gap_median": 0.00021,
+      "ig_gap_p95": 0.00131,
+      "spearman_ig_vs_gxi": 0.67063
+    },
+    {
+      "index": 3,
+      "model": "B",
+      "seed": 0,
+      "ig_gap_median": 0.00026,
+      "ig_gap_p95": 0.00158,
+      "spearman_ig_vs_gxi": 0.59067
+    },
+    {
+      "index": 4,
+      "model": "B",
+      "seed": 1,
+      "ig_gap_median": 0.00026,
+      "ig_gap_p95": 0.00128,
+      "spearman_ig_vs_gxi": 0.61142
+    },
+    {
+      "index": 5,
+      "model": "B",
+      "seed": 2,
+      "ig_gap_median": 0.00025,
+      "ig_gap_p95": 0.00208,
+      "spearman_ig_vs_gxi": 0.62409
+    }
+  ],
+  "faithfulness": [
+    {
+      "model": "A",
+      "test": "deletion",
+      "order": "Grad\u00d7Input",
+      "mean": 0.19672,
+      "std": 0.00518
+    },
+    {
+      "model": "A",
+      "test": "deletion",
+      "order": "IG",
+      "mean": 0.1644,
+      "std": 0.00879
+    },
+    {
+      "model": "A",
+      "test": "deletion",
+      "order": "permutation (global)",
+      "mean": 0.19769,
+      "std": 0.00385
+    },
+    {
+      "model": "A",
+      "test": "deletion",
+      "order": "random",
+      "mean": 0.28409,
+      "std": 0.00316
+    },
+    {
+      "model": "A",
+      "test": "insertion",
+      "order": "Grad\u00d7Input",
+      "mean": 0.37984,
+      "std": 0.00564
+    },
+    {
+      "model": "A",
+      "test": "insertion",
+      "order": "IG",
+      "mean": 0.41969,
+      "std": 0.00456
+    },
+    {
+      "model": "A",
+      "test": "insertion",
+      "order": "permutation (global)",
+      "mean": 0.35731,
+      "std": 0.01057
+    },
+    {
+      "model": "A",
+      "test": "insertion",
+      "order": "random",
+      "mean": 0.2831,
+      "std": 0.0027
+    },
+    {
+      "model": "B",
+      "test": "deletion",
+      "order": "Grad\u00d7Input",
+      "mean": 0.21506,
+      "std": 0.01204
+    },
+    {
+      "model": "B",
+      "test": "deletion",
+      "order": "IG",
+      "mean": 0.17912,
+      "std": 0.01577
+    },
+    {
+      "model": "B",
+      "test": "deletion",
+      "order": "permutation (global)",
+      "mean": 0.23078,
+      "std": 0.0083
+    },
+    {
+      "model": "B",
+      "test": "deletion",
+      "order": "random",
+      "mean": 0.29931,
+      "std": 0.0037
+    },
+    {
+      "model": "B",
+      "test": "insertion",
+      "order": "Grad\u00d7Input",
+      "mean": 0.39941,
+      "std": 0.00286
+    },
+    {
+      "model": "B",
+      "test": "insertion",
+      "order": "IG",
+      "mean": 0.43674,
+      "std": 0.01002
+    },
+    {
+      "model": "B",
+      "test": "insertion",
+      "order": "permutation (global)",
+      "mean": 0.36455,
+      "std": 0.00894
+    },
+    {
+      "model": "B",
+      "test": "insertion",
+      "order": "random",
+      "mean": 0.29925,
+      "std": 0.00445
+    }
+  ],
+  "counterfactual": [
+    {
+      "model": "A",
+      "condition": "original",
+      "miou_fov_mean": 0.14946,
+      "miou_fov_std": 0.00315,
+      "flip_rate_mean": 0.0,
+      "flip_rate_std": 0.0,
+      "iou_grass_mean": 0.59193,
+      "iou_grass_std": 0.01179,
+      "iou_concrete_mean": 0.1553,
+      "iou_concrete_std": 0.01144,
+      "iou_puddle_mean": 0.08338,
+      "iou_puddle_std": 0.02752,
+      "iou_mud_mean": 0.02721,
+      "iou_mud_std": 0.00061
+    },
+    {
+      "model": "B",
+      "condition": "camera_off",
+      "miou_fov_mean": 0.15826,
+      "miou_fov_std": 0.00308,
+      "flip_rate_mean": 0.26428,
+      "flip_rate_std": 0.01003,
+      "iou_grass_mean": 0.66653,
+      "iou_grass_std": 0.01865,
+      "iou_concrete_mean": 0.19739,
+      "iou_concrete_std": 0.00881,
+      "iou_puddle_mean": 0.14015,
+      "iou_puddle_std": 0.02843,
+      "iou_mud_mean": 0.01874,
+      "iou_mud_std": 0.00855
+    },
+    {
+      "model": "B",
+      "condition": "exposure \u00d70.6",
+      "miou_fov_mean": 0.15255,
+      "miou_fov_std": 0.00304,
+      "flip_rate_mean": 0.14752,
+      "flip_rate_std": 0.00434,
+      "iou_grass_mean": 0.67943,
+      "iou_grass_std": 0.00176,
+      "iou_concrete_mean": 0.10171,
+      "iou_concrete_std": 0.01952,
+      "iou_puddle_mean": 0.1315,
+      "iou_puddle_std": 0.01147,
+      "iou_mud_mean": 0.05291,
+      "iou_mud_std": 0.00482
+    },
+    {
+      "model": "B",
+      "condition": "exposure \u00d70.8",
+      "miou_fov_mean": 0.15211,
+      "miou_fov_std": 0.00454,
+      "flip_rate_mean": 0.07931,
+      "flip_rate_std": 0.00382,
+      "iou_grass_mean": 0.66761,
+      "iou_grass_std": 0.00229,
+      "iou_concrete_mean": 0.1737,
+      "iou_concrete_std": 0.03196,
+      "iou_puddle_mean": 0.11245,
+      "iou_puddle_std": 0.01242,
+      "iou_mud_mean": 0.0545,
+      "iou_mud_std": 0.00334
+    },
+    {
+      "model": "B",
+      "condition": "exposure \u00d71.2",
+      "miou_fov_mean": 0.1516,
+      "miou_fov_std": 0.00308,
+      "flip_rate_mean": 0.07669,
+      "flip_rate_std": 0.0031,
+      "iou_grass_mean": 0.6394,
+      "iou_grass_std": 0.00969,
+      "iou_concrete_mean": 0.32948,
+      "iou_concrete_std": 0.0251,
+      "iou_puddle_mean": 0.08789,
+      "iou_puddle_std": 0.00803,
+      "iou_mud_mean": 0.05344,
+      "iou_mud_std": 0.00404
+    },
+    {
+      "model": "B",
+      "condition": "exposure \u00d71.4",
+      "miou_fov_mean": 0.14289,
+      "miou_fov_std": 0.00291,
+      "flip_rate_mean": 0.14285,
+      "flip_rate_std": 0.00446,
+      "iou_grass_mean": 0.61922,
+      "iou_grass_std": 0.01246,
+      "iou_concrete_mean": 0.29413,
+      "iou_concrete_std": 0.02887,
+      "iou_puddle_mean": 0.07722,
+      "iou_puddle_std": 0.0106,
+      "iou_mud_mean": 0.04845,
+      "iou_mud_std": 0.00339
+    },
+    {
+      "model": "B",
+      "condition": "grayscale",
+      "miou_fov_mean": 0.15408,
+      "miou_fov_std": 0.00216,
+      "flip_rate_mean": 0.22543,
+      "flip_rate_std": 0.00804,
+      "iou_grass_mean": 0.5979,
+      "iou_grass_std": 0.01709,
+      "iou_concrete_mean": 0.27116,
+      "iou_concrete_std": 0.01121,
+      "iou_puddle_mean": 0.1033,
+      "iou_puddle_std": 0.04032,
+      "iou_mud_mean": 0.01788,
+      "iou_mud_std": 0.00189
+    },
+    {
+      "model": "B",
+      "condition": "original",
+      "miou_fov_mean": 0.1543,
+      "miou_fov_std": 0.00353,
+      "flip_rate_mean": 0.0,
+      "flip_rate_std": 0.0,
+      "iou_grass_mean": 0.65517,
+      "iou_grass_std": 0.00602,
+      "iou_concrete_mean": 0.28944,
+      "iou_concrete_std": 0.02647,
+      "iou_puddle_mean": 0.09807,
+      "iou_puddle_std": 0.00714,
+      "iou_mud_mean": 0.05477,
+      "iou_mud_std": 0.0043
+    },
+    {
+      "model": "B",
+      "condition": "shuffle_in_frame",
+      "miou_fov_mean": 0.12724,
+      "miou_fov_std": 0.00245,
+      "flip_rate_mean": 0.28394,
+      "flip_rate_std": 0.00448,
+      "iou_grass_mean": 0.56805,
+      "iou_grass_std": 0.00852,
+      "iou_concrete_mean": 0.15755,
+      "iou_concrete_std": 0.02427,
+      "iou_puddle_mean": 0.05925,
+      "iou_puddle_std": 0.00305,
+      "iou_mud_mean": 0.03165,
+      "iou_mud_std": 0.00149
+    }
+  ],
+  "embedding": [
+    {
+      "model": "A",
+      "silhouette_mean": 0.07037,
+      "silhouette_std": 0.00525,
+      "knn5_acc_mean": 0.61417,
+      "knn5_acc_std": 0.00473
+    },
+    {
+      "model": "B",
+      "silhouette_mean": 0.09567,
+      "silhouette_std": 0.01214,
+      "knn5_acc_mean": 0.65562,
+      "knn5_acc_std": 0.0038
+    }
+  ],
+  "ece": [
+    {
+      "scope": "all",
+      "model": "A",
+      "mean": 0.11867,
+      "std": 0.00497
+    },
+    {
+      "scope": "all",
+      "model": "B",
+      "mean": 0.10741,
+      "std": 0.00877
+    },
+    {
+      "scope": "fov",
+      "model": "A",
+      "mean": 0.11642,
+      "std": 0.00865
+    },
+    {
+      "scope": "fov",
+      "model": "B",
+      "mean": 0.05608,
+      "std": 0.00705
+    }
+  ]
+}
