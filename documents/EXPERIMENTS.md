@@ -4,7 +4,18 @@ One row per experiment, newest at the bottom, including failures. Format and
 status values: `documents/RULES.md` section 8. Primary metric: test mIoU
 (14 classes), model selection on val mIoU only.
 
-Frame list: `data/interim/selected_frames.txt` (version: v1, 2026-12-01, seed 42, rare_min_points 20; copy in `output/E000_data/`)
+Frame list: `data/interim/selected_frames.txt` (version: v1, 2026-12-01, seed 42, rare_min_points 20; copy in `output/01_data/`)
+
+Notebooks and outputs share one number per stage:
+
+| Experiment | Notebook | Output |
+|---|---|---|
+| E000_data | `notebook/01_data.ipynb` | `output/01_data/` |
+| E001_eda | `notebook/02_eda.ipynb` | `output/02_eda/` |
+| E002_features | `notebook/03_preprocessing.ipynb` | `output/03_preprocessing/` |
+| E003_baseline | `notebook/04_modeling.ipynb` (Approach 1) | `output/04_modeling/baseline/` |
+| E004_ablation | `notebook/04_modeling.ipynb` (Approach 2) | `output/04_modeling/ablation/` |
+| E005_xai | `notebook/04_modeling.ipynb` (Approach 3) | `output/04_modeling/xai/` |
 
 ## Log
 
