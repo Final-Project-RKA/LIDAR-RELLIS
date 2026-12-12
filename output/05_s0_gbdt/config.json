@@ -1,0 +1,20 @@
+{
+  "scenario": "S0",
+  "title": "GBDT (XGBoost) pada 15 fitur titik + data mining global",
+  "out_name": "05_s0_gbdt",
+  "model": "gbdt",
+  "method": {
+    "loss": "ce"
+  },
+  "use_rgb": true,
+  "camera": false,
+  "camera_only": false,
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "n_estimators": 400,
+  "root": "/marimo/rellis",
+  "debug": 0
+}
