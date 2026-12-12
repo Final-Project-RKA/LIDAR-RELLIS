@@ -1,0 +1,48 @@
+08:04:45 [S6] seed 0 ep 01 loss 5.2724 val mIoU 0.2719 (207s)
+08:08:26 [S6] seed 0 ep 02 loss 3.8419 val mIoU 0.4555 (221s)
+08:11:36 [S6] seed 0 ep 03 loss 3.3312 val mIoU 0.3498 (189s)
+08:15:13 [S6] seed 0 ep 04 loss 2.9330 val mIoU 0.4504 (217s)
+08:19:05 [S6] seed 0 ep 05 loss 2.6024 val mIoU 0.4385 (232s)
+08:22:42 [S6] seed 0 ep 06 loss 2.5776 val mIoU 0.4456 (217s)
+08:26:20 [S6] seed 0 ep 07 loss 2.4818 val mIoU 0.4407 (219s)
+08:29:37 [S6] seed 0 ep 08 loss 2.3363 val mIoU 0.4184 (196s)
+08:32:25 [S6] seed 1 ep 01 loss 3.7744 val mIoU 0.2530 (168s)
+08:35:21 [S6] seed 1 ep 02 loss 3.2956 val mIoU 0.3349 (176s)
+08:37:36 [S6] seed 1 ep 03 loss 2.9624 val mIoU 0.3628 (135s)
+08:40:15 [S6] seed 1 ep 04 loss 3.0495 val mIoU 0.3494 (158s)
+08:42:56 [S6] seed 1 ep 05 loss 2.8257 val mIoU 0.4174 (161s)
+08:45:37 [S6] seed 1 ep 06 loss 2.7476 val mIoU 0.4006 (161s)
+08:48:20 [S6] seed 1 ep 07 loss 2.7990 val mIoU 0.4350 (163s)
+08:51:01 [S6] seed 1 ep 08 loss 2.5661 val mIoU 0.4657 (161s)
+08:53:42 [S6] seed 1 ep 09 loss 2.5164 val mIoU 0.4560 (161s)
+08:56:24 [S6] seed 1 ep 10 loss 2.4918 val mIoU 0.4606 (162s)
+08:59:04 [S6] seed 1 ep 11 loss 2.2841 val mIoU 0.4573 (160s)
+09:01:45 [S6] seed 1 ep 12 loss 2.3051 val mIoU 0.4610 (161s)
+09:04:26 [S6] seed 1 ep 13 loss 2.2423 val mIoU 0.4681 (161s)
+09:06:45 [S6] seed 1 ep 14 loss 2.1870 val mIoU 0.4690 (138s)
+09:09:09 [S6] seed 1 ep 15 loss 2.2785 val mIoU 0.4671 (145s)
+09:11:36 [S6] seed 2 ep 01 loss 3.7169 val mIoU 0.2612 (147s)
+09:13:49 [S6] seed 2 ep 02 loss 3.3247 val mIoU 0.3094 (133s)
+09:15:55 [S6] seed 2 ep 03 loss 2.9480 val mIoU 0.3566 (125s)
+09:17:59 [S6] seed 2 ep 04 loss 2.9040 val mIoU 0.3627 (125s)
+09:20:04 [S6] seed 2 ep 05 loss 2.7608 val mIoU 0.4243 (125s)
+09:22:10 [S6] seed 2 ep 06 loss 2.5747 val mIoU 0.4631 (125s)
+09:24:14 [S6] seed 2 ep 07 loss 2.5250 val mIoU 0.4605 (124s)
+09:26:20 [S6] seed 2 ep 08 loss 2.5313 val mIoU 0.4484 (126s)
+09:28:25 [S6] seed 2 ep 09 loss 2.3617 val mIoU 0.4479 (125s)
+09:30:30 [S6] seed 2 ep 10 loss 2.2649 val mIoU 0.4630 (125s)
+09:32:25 [S6] seed 2 ep 11 loss 2.2326 val mIoU 0.4664 (115s)
+09:34:41 [S6] seed 2 ep 12 loss 2.1894 val mIoU 0.4671 (136s)
+09:36:43 [S6] seed 2 ep 13 loss 2.1701 val mIoU 0.4690 (121s)
+09:39:01 [S6] seed 2 ep 14 loss 2.1532 val mIoU 0.4721 (138s)
+09:41:11 [S6] seed 2 ep 15 loss 2.1360 val mIoU 0.4725 (130s)
+09:54:50 [xai] 6_1_permutation
+09:55:15 [xai] 6_2_attribution
+09:55:22 [xai] 6_3_deletion
+09:56:05 [xai] 6_4_sanity
+09:56:12 [xai] 6_5_modality_shapley
+09:56:19 [xai] 6_6_gate
+09:56:37 [xai] 6_7_colour_cf
+09:56:37 [xai] 6_8_bev_saliency
+09:56:39 [xai] 6_9_gradcam
+# NOTE (cleanup): 10 lines '[S6] seed 0 ep 01-10' between 08:40 and 09:04 came from a duplicate queue (F4b) writing into this folder; it was killed at ep 10 before saving anything and its lines were removed here. The kept run is queue F4.
