@@ -1,0 +1,30 @@
+07:42:34 download done
+07:42:37 prepare 0/26 frames (2s)
+07:42:38 cache built in 4s -> /marimo/rellis/data/interim/scn_v1_debug
+07:42:38 points debug {'train': (15, 291849), 'val': (4, 89215), 'test': (7, 113759)}
+07:42:44 camera features train: (45744, 384) (2s)
+07:42:45 camera features val: (12250, 384) (3s)
+07:42:46 camera features test: (21133, 384) (4s)
+07:42:46 CACHE_DONE debug
+07:42:49 prepare 0/1500 frames (3s)
+07:42:53 prepare 100/1500 frames (7s)
+07:42:58 prepare 200/1500 frames (12s)
+07:43:01 prepare 300/1500 frames (15s)
+07:43:07 prepare 400/1500 frames (21s)
+07:43:11 prepare 500/1500 frames (24s)
+07:43:16 prepare 600/1500 frames (30s)
+07:43:19 prepare 700/1500 frames (33s)
+07:43:24 prepare 800/1500 frames (38s)
+07:43:29 prepare 900/1500 frames (43s)
+07:43:34 prepare 1000/1500 frames (47s)
+07:43:38 prepare 1100/1500 frames (52s)
+07:43:43 prepare 1200/1500 frames (56s)
+07:43:47 prepare 1300/1500 frames (61s)
+07:43:52 prepare 1400/1500 frames (66s)
+07:44:00 cache built in 73s -> /marimo/rellis/data/interim/scn_v1
+07:44:12 points full {'train': (900, 17776296), 'val': (225, 4782504), 'test': (375, 6800445)}
+07:44:12 PREPARE_FULL_DONE
+07:45:33 camera features train: (2757849, 384) (25s)
+07:45:39 camera features val: (683665, 384) (31s)
+07:45:49 camera features test: (1083048, 384) (41s)
+07:45:49 CACHE_DONE full

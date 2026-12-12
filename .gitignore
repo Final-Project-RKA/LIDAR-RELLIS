@@ -156,3 +156,11 @@ desktop.ini
 # ------------------------------------------------------------------------------
 .firecrawl/
 AGENTS.md
+# ------------------------------------------------------------------------------
+# 11. Large per-point prediction dumps (regenerable; only test_pred + test_cm kept)
+# ------------------------------------------------------------------------------
+output/**/preds/test_conf_*.npy
+output/**/preds/test_entropy_*.npy
+
+# webui/lib is source code, not a Python build dir (overrides `lib/` above)
+!webui/lib/

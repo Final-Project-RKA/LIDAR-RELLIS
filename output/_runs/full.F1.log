@@ -1,0 +1,7 @@
+START 05_s0_gbdt 2026-12-08T07:47:38
+END 05_s0_gbdt rc=0 errors=0 2026-12-08T07:54:52
+START 06_s1_mlp_lidar 2026-12-08T07:54:52
+END 06_s1_mlp_lidar rc=0 errors=0 2026-12-08T08:11:43
+START 07_s2_mlp_fusion 2026-12-08T08:11:43
+END 07_s2_mlp_fusion rc=0 errors=0 2026-12-08T08:30:25
+ALL_DONE full F1 2026-12-08T08:30:25

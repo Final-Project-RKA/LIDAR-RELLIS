@@ -1,0 +1,58 @@
+[
+  {
+    "id": "S0",
+    "nb": "05_s0_gbdt",
+    "out": "05_s0_gbdt",
+    "title": "GBDT (XGBoost) pada 15 fitur titik + data mining global",
+    "model": "gbdt"
+  },
+  {
+    "id": "S1",
+    "nb": "06_s1_mlp_lidar",
+    "out": "06_s1_mlp_lidar",
+    "title": "PointMLPNet LiDAR-only (11 fitur)",
+    "model": "mlp"
+  },
+  {
+    "id": "S2",
+    "nb": "07_s2_mlp_fusion",
+    "out": "07_s2_mlp_fusion",
+    "title": "PointMLPNet LiDAR + RGB (fusi awal, 15 fitur)",
+    "model": "mlp"
+  },
+  {
+    "id": "S3",
+    "nb": "08_s3_pointunet_lidar",
+    "out": "08_s3_pointunet_lidar",
+    "title": "Point U-Net kNN LiDAR-only",
+    "model": "point_unet"
+  },
+  {
+    "id": "S4",
+    "nb": "09_s4_camera",
+    "out": "09_s4_camera",
+    "title": "Kamera saja: ResNet-34 beku + MLP (in-FOV)",
+    "model": "mlp"
+  },
+  {
+    "id": "S5",
+    "nb": "10_s5_gated_fusion",
+    "out": "10_s5_gated_fusion",
+    "title": "Fusi bergerbang Point U-Net + ResNet (loss standar)",
+    "model": "fusion"
+  },
+  {
+    "id": "S6",
+    "nb": "11_s6_gated_fcm",
+    "out": "11_s6_gated_fcm",
+    "title": "Fusi bergerbang + loss multimodal L_FCM",
+    "model": "fusion"
+  },
+  {
+    "id": "S7",
+    "nb": "12_s7_salsanext",
+    "out": "12_s7_salsanext",
+    "title": "SalsaNext (citra range 64\u00d71024) LiDAR-only",
+    "model": "salsanext"
+  }
+]

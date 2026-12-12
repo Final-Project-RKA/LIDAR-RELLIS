@@ -228,6 +228,7 @@ mIoU uji atas 14 kelas (*void* diabaikan), rerata ± SD dari 3 *seed*. *Checkpoi
 │       ├── compare_viz.py     notebook 13 bagian 7 (analisis lintas skenario)
 │       └── stages.py          tahap-tahap yang dipanggil setiap notebook, berurutan
 ├── scripts/                   generator notebook dan alat pemeliharaan (lihat Reproduksibilitas)
+├── webui/                     aplikasi Streamlit untuk menjelajahi hasil (terpisah, hanya membaca output/)
 ├── output/<NN_nama>/          semua yang ditulis notebook (gambar, metrik, prediksi)
 ├── report/
 │   ├── main.tex               proposal awal (LaTeX IEEE)
@@ -322,6 +323,18 @@ jupyter nbconvert --to notebook --execute --inplace notebook/13_comparison.ipynb
 | `scripts/embed_figures.py` | Menyisipkan PNG tersimpan ke notebook yang sel gambarnya hanya berisi teks `<Figure size …>` (tersedia `--dry-run`) |
 | `scripts/recalibrate.py` | Menghitung ulang *temperature scaling* dan ECE dengan *fit* yang sudah diperbaiki |
 | `report/proposal/figures/make_results_figures.py` | Membangun ulang gambar laporan dari `output/` |
+
+### WebUI
+
+Folder [`webui/`](webui/) berisi aplikasi Streamlit untuk menjelajahi hasil: ringkasan, satu skenario, perbandingan, frame uji, label dan sensor, serta penampil scan 3D. Aplikasi ini punya lingkungan Python sendiri dan hanya membaca `output/`.
+
+```bash
+cd webui
+uv sync
+uv run streamlit run app.py
+```
+
+Penampil 3D membutuhkan ekspor titik uji dari molab; caranya ada di [`webui/README.md`](webui/README.md).
 
 ---
 

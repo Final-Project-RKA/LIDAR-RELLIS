@@ -1,0 +1,11 @@
+/marimo/rellis/src/harness/evaluate.py:69: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:836.)
+  return float(t.exp())
+05_s0_gbdt: chosen=kNN-9 T=0.993 ECE 0.0081 -> 0.0062
+06_s1_mlp_lidar: chosen=kNN-9 T=1.164 ECE 0.0426 -> 0.0574
+07_s2_mlp_fusion: chosen=kNN-9 T=1.161 ECE 0.0472 -> 0.0482
+/marimo/rellis/src/harness/train.py:35: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at /pytorch/torch/csrc/utils/tensor_numpy.cpp:213.)
+  t["cam"] = torch.as_tensor(np.asarray(cams[s]), device=self.dev).float()
+09_s4_camera: chosen=kNN-5 T=1.358 ECE 0.0277 -> 0.0605
+12_s7_salsanext: chosen=kNN-9 T=1.014 ECE 0.0260 -> 0.0252
+RECALIB_DONE rc=0

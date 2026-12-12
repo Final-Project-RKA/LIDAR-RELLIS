@@ -1,0 +1,11 @@
+START 08_s3_pointunet_lidar 2026-12-08T07:46:15
+END 08_s3_pointunet_lidar rc=0 errors=0 2026-12-08T07:47:18
+START 09_s4_camera 2026-12-08T07:47:18
+END 09_s4_camera rc=0 errors=15 2026-12-08T07:47:33
+START 10_s5_gated_fusion 2026-12-08T07:47:33
+END 10_s5_gated_fusion rc=0 errors=0 2026-12-08T07:48:44
+START 11_s6_gated_fcm 2026-12-08T07:48:44
+END 11_s6_gated_fcm rc=0 errors=0 2026-12-08T07:50:00
+START 12_s7_salsanext 2026-12-08T07:50:00
+END 12_s7_salsanext rc=0 errors=0 2026-12-08T07:50:49
+ALL_DONE smoke B 2026-12-08T07:50:49

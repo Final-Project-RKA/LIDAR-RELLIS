@@ -196,14 +196,15 @@ def _init_worker(raw_dir, zips):
     _ARCH = RellisArchive(raw_dir, zips)
 
 
-def map_frames(fn, keys, raw_dir, zips, workers: int = 8, chunksize: int = 8):
-    """Yield fn(archive, key) for each key, in order, using forked workers."""
+def map_frames(fn, keys, raw_dir, zips, workers: int = 8, chunksize: int = 8, ctx: str = "fork"):
+    """Yield fn(archive, key) for each key, in order, using worker processes (`ctx` start method;
+    use "forkserver" when the caller already holds a CUDA context)."""
     from concurrent.futures import ProcessPoolExecutor
     from functools import partial
     from multiprocessing import get_context
 
     with ProcessPoolExecutor(
-        workers, mp_context=get_context("fork"), initializer=_init_worker, initargs=(raw_dir, zips)
+        workers, mp_context=get_context(ctx), initializer=_init_worker, initargs=(raw_dir, zips)
     ) as ex:
         yield from ex.map(partial(_call, fn), keys, chunksize=chunksize)
 

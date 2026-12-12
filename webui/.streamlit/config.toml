@@ -1,0 +1,27 @@
+[server]
+headless = true
+runOnSave = false
+
+[browser]
+gatherUsageStats = false
+
+[theme]
+base = "light"
+primaryColor = "#2F5B4C"
+backgroundColor = "#EEF1EC"
+secondaryBackgroundColor = "#E3E8E0"
+textColor = "#1F2D2A"
+linkColor = "#2D6A85"
+borderColor = "#CBD3C8"
+baseRadius = "4px"
+font = "Barlow:https://fonts.googleapis.com/css2?family=Barlow:ital,wght@0,400;0,500;0,600;1,400&display=swap"
+headingFont = "Barlow Condensed:https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&display=swap"
+headingFontWeights = [600, 600, 600, 600, 600, 600]
+chartCategoricalColors = ["#737A72", "#4E7A3B", "#2D6A85", "#96661A"]
+
+[theme.sidebar]
+backgroundColor = "#E3E8E0"
+secondaryBackgroundColor = "#EEF1EC"
+
+[client]
+toolbarMode = "viewer"
