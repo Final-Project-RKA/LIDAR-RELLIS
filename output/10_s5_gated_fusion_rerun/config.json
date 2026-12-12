@@ -1,0 +1,25 @@
+{
+  "scenario": "S5",
+  "title": "Fusi bergerbang Point U-Net + ResNet (loss standar)",
+  "out_name": "10_s5_gated_fusion",
+  "model": "fusion",
+  "method": {
+    "loss": "ce",
+    "lovasz": true
+  },
+  "use_rgb": false,
+  "camera": true,
+  "camera_only": false,
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "epochs": 15,
+  "batch_frames": 4,
+  "lr": 0.002,
+  "weight_decay": 0.0001,
+  "patience": 6,
+  "root": "/marimo/rellis",
+  "debug": 0
+}

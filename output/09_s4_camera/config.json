@@ -1,0 +1,22 @@
+{
+  "scenario": "S4",
+  "title": "Kamera saja: ResNet-34 beku + MLP (in-FOV)",
+  "out_name": "09_s4_camera",
+  "model": "mlp",
+  "method": {
+    "loss": "ce"
+  },
+  "use_rgb": false,
+  "camera": true,
+  "camera_only": true,
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "epochs": 30,
+  "batch": 8192,
+  "lr": 0.001,
+  "root": "/marimo/rellis",
+  "debug": 0
+}
