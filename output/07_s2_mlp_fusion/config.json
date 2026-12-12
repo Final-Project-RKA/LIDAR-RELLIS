@@ -1,0 +1,22 @@
+{
+  "scenario": "S2",
+  "title": "PointMLPNet LiDAR + RGB (fusi awal, 15 fitur)",
+  "out_name": "07_s2_mlp_fusion",
+  "model": "mlp",
+  "method": {
+    "loss": "ce"
+  },
+  "use_rgb": true,
+  "camera": false,
+  "camera_only": false,
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "epochs": 30,
+  "batch": 8192,
+  "lr": 0.001,
+  "root": "/marimo/rellis",
+  "debug": 0
+}

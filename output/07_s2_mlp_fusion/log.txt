@@ -1,0 +1,99 @@
+08:12:18 [S2] seed 0 ep 01 loss 0.6489 val mIoU 0.2284
+08:12:25 [S2] seed 0 ep 02 loss 0.6135 val mIoU 0.2291
+08:12:31 [S2] seed 0 ep 03 loss 0.6046 val mIoU 0.2312
+08:12:38 [S2] seed 0 ep 04 loss 0.5991 val mIoU 0.2348
+08:12:44 [S2] seed 0 ep 05 loss 0.5952 val mIoU 0.2355
+08:12:50 [S2] seed 0 ep 06 loss 0.5922 val mIoU 0.2317
+08:12:57 [S2] seed 0 ep 07 loss 0.5898 val mIoU 0.2362
+08:13:04 [S2] seed 0 ep 08 loss 0.5878 val mIoU 0.2364
+08:13:10 [S2] seed 0 ep 09 loss 0.5860 val mIoU 0.2316
+08:13:17 [S2] seed 0 ep 10 loss 0.5845 val mIoU 0.2326
+08:13:23 [S2] seed 0 ep 11 loss 0.5831 val mIoU 0.2335
+08:13:30 [S2] seed 0 ep 12 loss 0.5818 val mIoU 0.2348
+08:13:36 [S2] seed 0 ep 13 loss 0.5807 val mIoU 0.2333
+08:13:42 [S2] seed 0 ep 14 loss 0.5796 val mIoU 0.2338
+08:13:49 [S2] seed 0 ep 15 loss 0.5786 val mIoU 0.2321
+08:13:55 [S2] seed 0 ep 16 loss 0.5776 val mIoU 0.2341
+08:14:02 [S2] seed 0 ep 17 loss 0.5770 val mIoU 0.2329
+08:14:09 [S2] seed 0 ep 18 loss 0.5761 val mIoU 0.2295
+08:14:15 [S2] seed 0 ep 19 loss 0.5753 val mIoU 0.2339
+08:14:22 [S2] seed 0 ep 20 loss 0.5747 val mIoU 0.2318
+08:14:28 [S2] seed 0 ep 21 loss 0.5740 val mIoU 0.2327
+08:14:35 [S2] seed 0 ep 22 loss 0.5735 val mIoU 0.2312
+08:14:41 [S2] seed 0 ep 23 loss 0.5730 val mIoU 0.2325
+08:14:48 [S2] seed 0 ep 24 loss 0.5725 val mIoU 0.2327
+08:14:55 [S2] seed 0 ep 25 loss 0.5721 val mIoU 0.2325
+08:15:02 [S2] seed 0 ep 26 loss 0.5719 val mIoU 0.2318
+08:15:09 [S2] seed 0 ep 27 loss 0.5717 val mIoU 0.2331
+08:15:15 [S2] seed 0 ep 28 loss 0.5715 val mIoU 0.2319
+08:15:22 [S2] seed 0 ep 29 loss 0.5714 val mIoU 0.2326
+08:15:28 [S2] seed 0 ep 30 loss 0.5713 val mIoU 0.2326
+08:15:35 [S2] seed 1 ep 01 loss 0.6489 val mIoU 0.2274
+08:15:41 [S2] seed 1 ep 02 loss 0.6129 val mIoU 0.2347
+08:15:48 [S2] seed 1 ep 03 loss 0.6042 val mIoU 0.2301
+08:15:55 [S2] seed 1 ep 04 loss 0.5989 val mIoU 0.2298
+08:16:01 [S2] seed 1 ep 05 loss 0.5951 val mIoU 0.2330
+08:16:08 [S2] seed 1 ep 06 loss 0.5923 val mIoU 0.2286
+08:16:14 [S2] seed 1 ep 07 loss 0.5900 val mIoU 0.2322
+08:16:20 [S2] seed 1 ep 08 loss 0.5879 val mIoU 0.2325
+08:16:27 [S2] seed 1 ep 09 loss 0.5863 val mIoU 0.2351
+08:16:33 [S2] seed 1 ep 10 loss 0.5848 val mIoU 0.2299
+08:16:40 [S2] seed 1 ep 11 loss 0.5834 val mIoU 0.2305
+08:16:46 [S2] seed 1 ep 12 loss 0.5822 val mIoU 0.2334
+08:16:53 [S2] seed 1 ep 13 loss 0.5810 val mIoU 0.2306
+08:16:59 [S2] seed 1 ep 14 loss 0.5800 val mIoU 0.2302
+08:17:06 [S2] seed 1 ep 15 loss 0.5791 val mIoU 0.2302
+08:17:12 [S2] seed 1 ep 16 loss 0.5783 val mIoU 0.2302
+08:17:19 [S2] seed 1 ep 17 loss 0.5774 val mIoU 0.2285
+08:17:25 [S2] seed 1 ep 18 loss 0.5765 val mIoU 0.2305
+08:17:32 [S2] seed 1 ep 19 loss 0.5758 val mIoU 0.2326
+08:17:38 [S2] seed 1 ep 20 loss 0.5752 val mIoU 0.2319
+08:17:45 [S2] seed 1 ep 21 loss 0.5746 val mIoU 0.2317
+08:17:51 [S2] seed 1 ep 22 loss 0.5742 val mIoU 0.2320
+08:17:57 [S2] seed 1 ep 23 loss 0.5736 val mIoU 0.2326
+08:18:04 [S2] seed 1 ep 24 loss 0.5732 val mIoU 0.2326
+08:18:10 [S2] seed 1 ep 25 loss 0.5729 val mIoU 0.2326
+08:18:17 [S2] seed 1 ep 26 loss 0.5725 val mIoU 0.2325
+08:18:23 [S2] seed 1 ep 27 loss 0.5724 val mIoU 0.2325
+08:18:30 [S2] seed 1 ep 28 loss 0.5721 val mIoU 0.2328
+08:18:36 [S2] seed 1 ep 29 loss 0.5721 val mIoU 0.2324
+08:18:44 [S2] seed 1 ep 30 loss 0.5719 val mIoU 0.2324
+08:18:51 [S2] seed 2 ep 01 loss 0.6465 val mIoU 0.2310
+08:18:58 [S2] seed 2 ep 02 loss 0.6127 val mIoU 0.2311
+08:19:04 [S2] seed 2 ep 03 loss 0.6041 val mIoU 0.2307
+08:19:11 [S2] seed 2 ep 04 loss 0.5987 val mIoU 0.2325
+08:19:17 [S2] seed 2 ep 05 loss 0.5948 val mIoU 0.2312
+08:19:23 [S2] seed 2 ep 06 loss 0.5919 val mIoU 0.2318
+08:19:30 [S2] seed 2 ep 07 loss 0.5895 val mIoU 0.2300
+08:19:36 [S2] seed 2 ep 08 loss 0.5874 val mIoU 0.2324
+08:19:43 [S2] seed 2 ep 09 loss 0.5858 val mIoU 0.2294
+08:19:49 [S2] seed 2 ep 10 loss 0.5843 val mIoU 0.2308
+08:19:56 [S2] seed 2 ep 11 loss 0.5829 val mIoU 0.2307
+08:20:02 [S2] seed 2 ep 12 loss 0.5816 val mIoU 0.2282
+08:20:09 [S2] seed 2 ep 13 loss 0.5805 val mIoU 0.2310
+08:20:15 [S2] seed 2 ep 14 loss 0.5794 val mIoU 0.2306
+08:20:22 [S2] seed 2 ep 15 loss 0.5784 val mIoU 0.2303
+08:20:28 [S2] seed 2 ep 16 loss 0.5776 val mIoU 0.2336
+08:20:35 [S2] seed 2 ep 17 loss 0.5768 val mIoU 0.2311
+08:20:40 [S2] seed 2 ep 18 loss 0.5760 val mIoU 0.2314
+08:20:47 [S2] seed 2 ep 19 loss 0.5752 val mIoU 0.2304
+08:20:53 [S2] seed 2 ep 20 loss 0.5746 val mIoU 0.2315
+08:21:00 [S2] seed 2 ep 21 loss 0.5739 val mIoU 0.2319
+08:21:06 [S2] seed 2 ep 22 loss 0.5734 val mIoU 0.2320
+08:21:12 [S2] seed 2 ep 23 loss 0.5730 val mIoU 0.2317
+08:21:19 [S2] seed 2 ep 24 loss 0.5725 val mIoU 0.2331
+08:21:25 [S2] seed 2 ep 25 loss 0.5721 val mIoU 0.2308
+08:21:32 [S2] seed 2 ep 26 loss 0.5718 val mIoU 0.2312
+08:21:39 [S2] seed 2 ep 27 loss 0.5716 val mIoU 0.2321
+08:21:45 [S2] seed 2 ep 28 loss 0.5714 val mIoU 0.2314
+08:21:51 [S2] seed 2 ep 29 loss 0.5714 val mIoU 0.2317
+08:21:58 [S2] seed 2 ep 30 loss 0.5712 val mIoU 0.2316
+08:28:50 [xai] 6_1_permutation
+08:28:51 [xai] 6_2_attribution
+08:28:52 [xai] 6_3_deletion
+08:28:55 [xai] 6_4_sanity
+08:28:56 [xai] 6_5_modality_shapley
+08:28:56 [xai] 6_6_gate
+08:28:56 [xai] 6_7_colour_cf
+08:28:59 [xai] 6_8_bev_saliency
+08:28:59 [xai] 6_9_gradcam
