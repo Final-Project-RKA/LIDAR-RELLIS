@@ -180,7 +180,7 @@ mIoU uji atas 14 kelas (*void* diabaikan), rerata ± SD dari 3 *seed*. *Checkpoi
 
 ¹ S4 hanya memprediksi titik di dalam FOV kamera, sehingga skor 360°-nya (0,066) menghitung semua titik di luar FOV sebagai salah.
 
-![Ringkasan hasil uji](report/proposal/figures/fig_res_overview.png)
+![Ringkasan hasil uji](output/13_comparison/figures/c1_overview.png)
 
 ### Temuan
 
@@ -195,7 +195,7 @@ mIoU uji atas 14 kelas (*void* diabaikan), rerata ± SD dari 3 *seed*. *Checkpoi
 - **Skenario saling melengkapi, tetapi *voting* sederhana tidak memanfaatkannya.** Di dalam FOV, 95% titik benar pada setidaknya satu skenario, tetapi *majority vote* biasa (0,288) lebih rendah dari model tunggal terbaik (0,332). Angka ini hanya menggambarkan data, bukan hasil model.
 - **Area dalam FOV lebih sulit bagi semua model**, termasuk model yang hanya memakai LiDAR. Jalur di depan robot memuat hampir semua titik lumpur, genangan, puing (*rubble*), dan batang kayu, sedangkan mIoU memberi bobot sama pada setiap kelas.
 
-![Ringkasan visualisasi lanjutan: kesepakatan label, galat di batas kelas, kesepakatan antarskenario](report/proposal/figures/fig_res_viz.png)
+![Ringkasan visualisasi lanjutan: kesepakatan label, galat di batas kelas, kesepakatan antarskenario](output/13_comparison/figures/c11_viz_summary.png)
 
 ---
 
