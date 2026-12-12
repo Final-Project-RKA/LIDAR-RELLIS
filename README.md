@@ -38,11 +38,12 @@ Notebook utama tersedia pada [`notebook/08_s3_pointunet_lidar.ipynb`](notebook/0
   - [Data](#data)
   - [Urutan menjalankan](#urutan-menjalankan)
   - [Skrip](#skrip)
+  - [WebUI](#webui)
 - [Keterbatasan dan Rencana Penelitian Lanjutan](#keterbatasan-dan-rencana-penelitian-lanjutan)
   - [Keterbatasan](#keterbatasan)
   - [Rencana lanjutan](#rencana-lanjutan)
 - [Kesimpulan](#kesimpulan)
-- [Laporan](#laporan)
+- [Demo Link](#demo-link)
 - [Tim Penyusun](#tim-penyusun)
 - [Sumber Dataset](#sumber-dataset)
 
@@ -364,15 +365,9 @@ Pada subset RELLIS-3D ini, konteks spasial yang dipelajari model jauh lebih pent
 
 ---
 
-## Laporan
+## Demo Link
 
-Laporan lengkap (bahasa Indonesia) tersedia di [`report/proposal/proposal_fp.pdf`](report/proposal/proposal_fp.pdf), dibangun dari `proposal_fp.typ`:
-
-```bash
-cd report/proposal
-python figures/make_results_figures.py          # opsional: bangun ulang gambar dari output/
-uvx --from typst python -c "import typst; typst.compile('proposal_fp.typ', output='proposal_fp.pdf')"
-```
+Kami melakukan deploy menggunakan streamlit untuk hasil percobaan yang sudah dilakukan, termasuk visualisasi tambahan seperti 3D comparison untuk LIDAR dan kamera secara langsung. Demonstransi tersedia secara publik melalui, [LIDAR Rellis 3D](https://lidar-rellis-3d.streamlit.app/)
 
 ---
 
