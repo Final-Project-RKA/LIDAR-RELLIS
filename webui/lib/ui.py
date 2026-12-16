@@ -48,7 +48,7 @@ def _template() -> go.layout.Template:
         yaxis=dict(gridcolor=RULE, zerolinecolor=RULE, linecolor=RULE, ticks="outside", tickcolor=RULE,
                    automargin=True),
         legend=dict(orientation="h", yanchor="bottom", y=1.02, x=0, bgcolor="rgba(0,0,0,0)"),
-        hoverlabel=dict(font=dict(family=FONT), bgcolor="#FFFFFF", bordercolor=RULE),
+        hoverlabel=dict(font=dict(family=FONT, color=INK), bgcolor="#FFFFFF", bordercolor=RULE),
         title=dict(font=dict(family=FONT_COND, size=18, color=INK), x=0, xanchor="left"),
     )
     return t

@@ -1,0 +1,5 @@
+streamlit>=1.46
+plotly>=5.24
+numpy
+pandas
+pillow
