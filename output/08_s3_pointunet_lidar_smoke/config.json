@@ -1,0 +1,24 @@
+{
+  "scenario": "S3",
+  "title": "Point U-Net kNN LiDAR-only",
+  "out_name": "08_s3_pointunet_lidar_smoke",
+  "model": "point_unet",
+  "method": {
+    "loss": "ce",
+    "lovasz": true
+  },
+  "use_rgb": false,
+  "camera": false,
+  "camera_only": false,
+  "seeds": [
+    0
+  ],
+  "epochs": 2,
+  "batch_frames": 4,
+  "lr": 0.002,
+  "weight_decay": 0.0001,
+  "patience": 8,
+  "root": "/marimo/rellis",
+  "debug": 1,
+  "n_estimators": 30
+}

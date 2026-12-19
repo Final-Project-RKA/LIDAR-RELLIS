@@ -1,0 +1,24 @@
+{
+  "scenario": "S7",
+  "title": "SalsaNext (citra range 64\u00d71024) LiDAR-only",
+  "out_name": "12_s7_salsanext_smoke",
+  "model": "salsanext",
+  "method": {
+    "loss": "ce",
+    "lovasz": true
+  },
+  "use_rgb": false,
+  "camera": false,
+  "camera_only": false,
+  "seeds": [
+    0
+  ],
+  "epochs": 2,
+  "batch_frames": 8,
+  "lr": 0.002,
+  "weight_decay": 0.0001,
+  "patience": 8,
+  "root": "/marimo/rellis",
+  "debug": 1,
+  "n_estimators": 30
+}

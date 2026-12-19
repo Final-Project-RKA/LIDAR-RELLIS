@@ -1,0 +1,11 @@
+07:51:37 [S4] seed 0 ep 01 loss 2.0547 val mIoU 0.0537
+07:51:37 [S4] seed 0 ep 02 loss 1.1124 val mIoU 0.0537
+07:51:41 [xai] 6_1_permutation
+07:51:41 [xai] 6_2_attribution
+07:51:41 [xai] 6_3_deletion
+07:51:42 [xai] 6_4_sanity
+07:51:42 [xai] 6_5_modality_shapley
+07:51:42 [xai] 6_6_gate
+07:51:42 [xai] 6_7_colour_cf
+07:51:42 [xai] 6_8_bev_saliency
+07:51:42 [xai] 6_9_gradcam
